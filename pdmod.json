@@ -1,0 +1,8 @@
+{
+  "id": "wind-breaks-debris",
+  "name": "Wind Breaks Debris",
+  "version": "0.1.0",
+  "author": "SnowRyze",
+  "description": "Twister, Whirlwind and Tornado break debris in their path instead of being held back by it.",
+  "online": "match"
+}
